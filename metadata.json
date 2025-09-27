@@ -1,0 +1,5 @@
+{
+  "name": "Salon Connect",
+  "description": "An internal application for hair salon owners and hairdressers to manage and track sales, revenue, and tips in real-time. It provides role-based access for owners (Patrons) and employees (Coiffeurs).",
+  "requestFramePermissions": []
+}
